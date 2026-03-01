@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Método HEDGE | Fabiano Macedo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description" content="Método HEDGE — Estratégia, comando e estrutura para empresários que querem escalar com previsibilidade.">
+    <meta property="og:title" content="Método HEDGE | Fabiano Macedo">
+    <meta property="og:description" content="Empresas travam por decisões desorganizadas. Assuma o governo.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root { --bg: #050505; --gold: #C5A059; --border: rgba(197,160,89,0.2); }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: var(--bg);
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .mesh-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 85% 15%, rgba(45, 0, 82, 0.4), transparent 45%);
+            z-index: -1;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            z-index: 1000;
+            background: rgba(5,5,5,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #111;
+        }
+
+        nav a {
+            color: #888;
+            text-decoration: none;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            margin: 0 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        nav a:hover { color: var(--gold); }
+
+        .logo-wrap {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding-top: 140px;
+            margin-bottom: 20px;
+        }
+
+        /* LOGO RETANGULAR ORIGINAL */
+        .logo-img {
+            width: 220px;
+            height: auto;
+        }
+
+        section {
+            padding: 60px 10% 80px;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-direction: column;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            line-height: 1.1;
+            margin: 0;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .gold {
+            color: var(--gold);
+            font-style: italic;
+        }
+
+        .btn-gold {
+            display: inline-block;
+            padding: 22px 50px;
+            background: var(--gold);
+            color: #000;
+            text-decoration: none;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+
+        .btn-gold:hover {
+            background: #fff;
+            transform: translateY(-3px);
+        }
+
+        .mentor-img {
+            width: 100%;
+            max-width: 480px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+
+        .pyramid {
+            width: 100%;
+            max-width: 700px;
+            margin-top: 50px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .tier {
+            border: 1px solid var(--border);
+            padding: 25px;
+            width: 100%;
+            background: rgba(255,255,255,0.02);
+            transition: 0.4s;
+            cursor: pointer;
+        }
+
+        .tier:hover {
+            border-color: var(--gold);
+            background: rgba(197,160,89,0.1);
+        }
+
+        .tier-1 { width: 60%; border-top: 3px solid var(--gold); }
+        .tier-2 { width: 85%; }
+
+        .tier h3 {
+            color: var(--gold);
+            margin: 0;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+
+        .tier-desc {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: 0.5s;
+            color: #aaa;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .tier:hover .tier-desc {
+            max-height: 200px;
+            opacity: 1;
+            margin-top: 15px;
+        }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            color: #333;
+            font-size: 0.7rem;
+        }
+
+        @media (max-width: 768px) {
+            .tier { width: 100% !important; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="mesh-bg"></div>
+
+<nav>
+    <a href="#home">Início</a>
+    <a href="#produtos">Ecossistema</a>
+    <a href="#diagnostico">Diagnóstico</a>
+</nav>
+
+<div class="logo-wrap" id="home">
+    <img src="https://i.ibb.co/jPBmn5SQ/Chat-GPT-Image-15-de-dez-de-2025-13-22-24.png" class="logo-img" alt="Método HEDGE">
+</div>
+
+<section>
+    <h1>Empresas travam por <br><span class="gold">decisões desorganizadas.</span></h1>
+
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfbx-WyihzUVKWGZaZZwH3UxQseOTioODHIDuIufWwCocMEQw/viewform?usp=header" target="_blank" class="btn-gold">
+        Solicitar Diagnóstico
+    </a>
+
+    <img src="https://i.ibb.co/gMYbTbq4/54.jpg" class="mentor-img" alt="Fabiano Macedo">
+</section>
+
+<section id="produtos">
+    <h2>Ecossistema <span class="gold">HEDGE</span></h2>
+
+    <div class="pyramid">
+        <div class="tier tier-1">
+            <span style="font-size: 0.6rem; color: #555; letter-spacing: 3px;">NÍVEL 1 — O CÉREBRO</span>
+            <h3>MÉTODO HEDGE</h3>
+            <p class="tier-desc">O DNA estratégico. Define como pensar e decidir antes de qualquer escala.</p>
+        </div>
+
+        <div class="tier tier-2">
+            <span style="font-size: 0.6rem; color: #555; letter-spacing: 3px;">NÍVEL 2 — A CONSCIÊNCIA</span>
+            <h3>A TRAVESSIA</h3>
+            <p class="tier-desc">Reposicionamento cirúrgico do empresário para sair do modo sobrevivência.</p>
+        </div>
+
+        <div class="tier tier-3">
+            <span style="font-size: 0.6rem; color: #555; letter-spacing: 3px;">NÍVEL 3 — A EXECUÇÃO</span>
+            <h3>VENDAS 360</h3>
+            <p class="tier-desc">Estratégia virando dinheiro previsível com processos e KPIs organizados.</p>
+        </div>
+    </div>
+</section>
+
+<section id="diagnostico">
+    <h2>Assuma o <span class="gold">Governo</span></h2>
+
+    <p style="color:#888; max-width:600px;">
+        O gargalo não é técnico, é de comando. Identifique seus pontos cegos hoje.
+    </p>
+
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfbx-WyihzUVKWGZaZZwH3UxQseOTioODHIDuIufWwCocMEQw/viewform?usp=header" target="_blank" class="btn-gold">
+        Abrir Formulário Oficial
+    </a>
+
+    <div style="margin-top:80px;">
+        <p style="color:#444; font-size:0.7rem; letter-spacing:2px;">CANAL DIRETO:</p>
+        <a href="mailto:fabiano.macedo@metodohedge.com.br" style="color:var(--gold); text-decoration:none; border-bottom:1px solid var(--gold);">
+            fabiano.macedo@metodohedge.com.br
+        </a>
+    </div>
+</section>
+
+<footer>
+© 2026 MÉTODO HEDGE | FABIANO MACEDO
+</footer>
+
+</body>
+</html>
